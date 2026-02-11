@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="hero">
+    <h1>Discover Your Next <span class="gradient-text">Obsession</span></h1>
+    <p>AI-powered recommendations, mood analysis, and box-office prediction.</p>
+</section>
+
+<div class="grid-container">
+    <!-- Card 1: Content Recommendation -->
+    <div class="card" id="recommend">
+        <h2><i class="fas fa-film"></i> Movie Match</h2>
+        <div class="input-group">
+            <input type="text" id="movieInput" placeholder="Enter a movie you love...">
+            <button onclick="getRecommendations()">Find Similar</button>
+        </div>
+        <div id="recResults" class="results-area"></div>
+    </div>
+
+    <!-- Card 2: Mood AI -->
+    <div class="card" id="mood">
+        <h2><i class="fas fa-brain"></i> Mood Scanner</h2>
+        <div class="input-group">
+            <input type="text" id="moodInput" placeholder="How are you feeling properly?">
+            <button onclick="getMoodRecs()">Analyze Mood</button>
+        </div>
+        <div id="moodResults" class="results-area"></div>
+    </div>
+
+    <!-- Card 3: Actor Search -->
+    <div class="card" id="actor">
+        <h2><i class="fas fa-user-astronaut"></i> Star Power</h2>
+        <div class="input-group">
+            <input type="text" id="actorInput" placeholder="Favorite Actor/Actress...">
+            <button onclick="getActorRecs()">Search</button>
+        </div>
+        <div id="actorResults" class="results-area"></div>
+    </div>
+
+    <!-- Card 4: Success Predictor -->
+    <div class="card" id="predict">
+        <h2><i class="fas fa-chart-line"></i> Box Office Oracle</h2>
+        <div class="form-grid">
+            <input type="number" id="predBudget" placeholder="Budget ($)">
+            <input type="text" id="predGenres" placeholder="Genres (Action, Comedy)">
+            <input type="text" id="predCast" placeholder="Lead Actor">
+            <input type="date" id="predDate">
+        </div>
+        <button onclick="predictSuccess()" class="full-width-btn">Predict Outcome</button>
+        <div id="predResult" class="results-area big-text"></div>
+    </div>
+</div>
+
+<!-- Chat Section -->
+<section class="chat-section" id="chat">
+    <div class="chat-container">
+        <div class="chat-header">
+            <h3><i class="fas fa-robot"></i> CineBot QA</h3>
+        </div>
+        <div class="chat-window" id="chatWindow">
+            <div class="message bot">Ask me anything about a movie!</div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="chatInput" placeholder="Type your question...">
+            <button onclick="sendChat()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+</section>
+{% endblock %}

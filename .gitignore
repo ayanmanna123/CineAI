@@ -1,0 +1,25 @@
+# Exclude large generated files
+*.pkl
+*.cbm
+*.h5
+*.model
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.idea/
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
