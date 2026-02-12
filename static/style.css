@@ -39,14 +39,45 @@ body {
     opacity: 0.4;
 }
 
-.g1 { width: 400px; height: 400px; background: var(--primary); top: -100px; left: -100px; animation: float 10s infinite; }
-.g2 { width: 300px; height: 300px; background: var(--accent); bottom: 10%; right: -50px; animation: float 12s infinite reverse; }
-.g3 { width: 200px; height: 200px; background: #ec4899; top: 40%; left: 30%; animation: float 15s infinite; }
+.g1 {
+    width: 400px;
+    height: 400px;
+    background: var(--primary);
+    top: -100px;
+    left: -100px;
+    animation: float 10s infinite;
+}
+
+.g2 {
+    width: 300px;
+    height: 300px;
+    background: var(--accent);
+    bottom: 10%;
+    right: -50px;
+    animation: float 12s infinite reverse;
+}
+
+.g3 {
+    width: 200px;
+    height: 200px;
+    background: #ec4899;
+    top: 40%;
+    left: 30%;
+    animation: float 15s infinite;
+}
 
 @keyframes float {
-    0% { transform: translate(0, 0); }
-    50% { transform: translate(30px, 40px); }
-    100% { transform: translate(0, 0); }
+    0% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(30px, 40px);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
 }
 
 nav {
@@ -62,6 +93,7 @@ nav {
     font-weight: 700;
     background: linear-gradient(to right, var(--primary), var(--accent));
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -91,6 +123,7 @@ nav {
 .gradient-text {
     background: linear-gradient(to right, #60a5fa, #c084fc);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -195,7 +228,8 @@ button:active {
     font-size: 1.5rem;
     font-weight: bold;
     text-align: center;
-    color: #4ade80; /* Success Green */
+    color: #4ade80;
+    /* Success Green */
 }
 
 /* Chat Section */
@@ -210,7 +244,8 @@ button:active {
     border: 1px solid var(--glass-border);
     border-radius: 16px;
     overflow: hidden;
-    height: 500px; /* Fixed height container */
+    height: 500px;
+    /* Fixed height container */
     display: flex;
     flex-direction: column;
 }
@@ -258,21 +293,39 @@ button:active {
 .chat-input input {
     background: transparent;
     border: none;
+    flex: 1;
+    color: white;
+    padding: 0.8rem;
 }
 
 .chat-input button {
     background: transparent;
-    color: var(--primary);
+    color: white;
     font-size: 1.2rem;
+    padding: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    min-width: 50px;
+    height: 100%;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.chat-input button:hover {
+    color: var(--primary);
 }
 
 ::-webkit-scrollbar {
     width: 8px;
 }
+
 ::-webkit-scrollbar-track {
-    background: rgba(0,0,0,0.1);
+    background: rgba(0, 0, 0, 0.1);
 }
+
 ::-webkit-scrollbar-thumb {
-    background: rgba(255,255,255,0.2);
+    background: rgba(255, 255, 255, 0.2);
     border-radius: 4px;
 }
